@@ -1,4 +1,4 @@
-# DataSalud Perú | Grupo 3
+# DataSalud Perú | Grupo 8
 
 Proyecto académico de Base de Datos Avanzada y Big Data (CIIN1021P), Universidad Privada del Norte, ciclo 2026-2, sede Lima - Los Olivos.
 

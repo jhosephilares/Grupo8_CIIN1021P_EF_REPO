@@ -1,4 +1,4 @@
-Scripts SQL y MongoDB - DataSalud Peru, Grupo 3
+Scripts SQL y MongoDB - DataSalud Peru, Grupo 8
 
 Contenido:
 - SQL/automatizacion: creacion, carga y pruebas controladas.

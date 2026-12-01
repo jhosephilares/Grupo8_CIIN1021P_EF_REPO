@@ -1,0 +1,16 @@
+Scripts SQL y MongoDB - DataSalud Peru, Grupo 3
+
+Contenido:
+- SQL/automatizacion: creacion, carga y pruebas controladas.
+- SQL/seguridad: roles, respaldos y pruebas de rendimiento.
+- SQL/bi/etl: modelo dimensional, ETL y consultas analiticas.
+- SQL/bigdata: consulta de comparacion con Spark.
+- MongoDB/paso4_mongo.js: demostracion CRUD principal.
+- MongoDB/paso4_mongo_registro_adicional.js: registro sintetico extra para prueba.
+
+Precauciones:
+- Revise rutas y requisitos del entorno antes de ejecutar los SQL.
+- El script principal de MongoDB reinicia la coleccion academica atenciones_anemia
+  si ya existe. No lo ejecute sobre una coleccion con datos que desee conservar.
+- Ejecute el registro adicional solo despues del script principal, si necesita
+  esa prueba. No contiene datos clinicos reales.

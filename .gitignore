@@ -1,0 +1,27 @@
+# Datos y respaldos: mantener fuera del repositorio
+*.csv
+*.tsv
+*.xlsx
+*.parquet
+*.bak
+*.trn
+*.mdf
+*.ldf
+*.bacpac
+*.bcp
+*.zip
+*.pbix
+*.pbit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
